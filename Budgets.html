@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>FinTrack - Budgets</title>
+
+    <link rel="stylesheet" href="./css/style.css">
+</head>
+
+<body>
+
+    <div class="app">
+
+        <!-- Sidebar -->
+
+        <aside class="sidebar">
+
+            <div class="logo">
+                💰 FinTrack
+            </div>
+
+            <nav class="sidebar-nav">
+
+                <a href="DashBoard.html" class="nav-link">
+                    🏠 Dashboard
+                </a>
+
+                <a href="Transactions.html" class="nav-link">
+                    💳 Transactions
+                </a>
+
+                <a href="Budgets.html" class="nav-link">
+                    📊 Budgets
+                </a>
+
+                <a href="savingsGoal.html" class="nav-link">
+                    🎯 Savings Goals
+                </a>
+
+                <a href="analytics.html" class="nav-link">
+                    📈 Analytics
+                </a>
+
+                <a href="financial-health.html" class="nav-link">
+                    ❤️ Financial Health
+                </a>
+
+            </nav>
+
+        </aside>
+
+
+        <!-- Main Content -->
+
+        <main class="main-content">
+
+            <!-- Header -->
+
+            <header class="top-header">
+
+                <div class="welcome">
+
+                    <h1>Monthly Budget</h1>
+
+                    <p>
+                        Plan and control your monthly spending
+                    </p>
+
+                </div>
+
+                <div class="profile">
+                    👤 Karuppasamy
+                </div>
+
+            </header>
+
+
+            <!-- Budget Summary -->
+
+            <section class="budget-summary">
+
+                <div class="budget-summary-card">
+
+                    <p>Total Budget</p>
+
+                    <h2 id="total-budget">
+                        ₹0
+                    </h2>
+
+                </div>
+
+
+                <div class="budget-summary-card">
+
+                    <p>Total Spent</p>
+
+                    <h2 id="total-spent">
+                        ₹0
+                    </h2>
+
+                </div>
+
+
+                <div class="budget-summary-card">
+
+                    <p>Remaining Budget</p>
+
+                    <h2 id="remaining-budget">
+                        ₹0
+                    </h2>
+
+                </div>
+
+
+                <div class="budget-summary-card">
+
+                    <p>Budget Usage</p>
+
+                    <h2 id="budget-usage">
+                        0%
+                    </h2>
+
+                </div>
+
+            </section>
+
+
+            <!-- Add Budget -->
+
+            <section class="add-budget">
+
+                <h2>
+                    Add Category Budget
+                </h2>
+
+
+                <div class="budget-form-group">
+
+                    <label for="budget-category">
+                        Category
+                    </label>
+
+                    <select id="budget-category">
+
+                        <option value="">
+                            Select Category
+                        </option>
+
+                        <option value="Food">
+                            Food
+                        </option>
+
+                        <option value="Travel">
+                            Travel
+                        </option>
+
+                        <option value="Shopping">
+                            Shopping
+                        </option>
+
+                        <option value="Bills">
+                            Bills
+                        </option>
+
+                    </select>
+
+                </div>
+
+
+                <div class="budget-form-group1">
+
+                    <label for="budget-amount">
+                        Budget Amount
+                    </label>
+
+                    <input
+                        type="number"
+                        id="budget-amount"
+                        placeholder="Enter budget amount"
+                    >
+
+                </div>
+
+
+                <button
+                    type="button"
+                    id="add-budget-btn"
+                >
+                    Add Budget
+                </button>
+
+            </section>
+
+
+            <!-- Budget List -->
+
+            <section class="budget-list">
+
+                <h2>
+                    My Budgets
+                </h2>
+
+                <div class="budget-cards" id="budget-cards">
+                    <!-- Budget cards will be created dynamically using JavaScript.-->
+
+                </div>
+
+            </section>
+
+        </main>
+
+    </div>
+
+
+    <!-- Budget JavaScript -->
+
+    <script src="js/Budgets.js"></script>
+
+</body>
+
+</html>

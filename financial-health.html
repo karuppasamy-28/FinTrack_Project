@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>FinTrack - Financial Health</title>
+
+    <link rel="stylesheet" href="./css/style.css">
+
+</head>
+
+<body>
+
+    <div class="app">
+
+        <!-- Sidebar -->
+
+        <aside class="sidebar">
+
+            <div class="logo">
+                💰 FinTrack
+            </div>
+
+            <nav class="sidebar-nav">
+
+                <a href="DashBoard.html" class="nav-link">
+                    🏠 Dashboard
+                </a>
+
+                <a href="Transactions.html" class="nav-link">
+                    💳 Transactions
+                </a>
+
+                <a href="Budgets.html" class="nav-link">
+                    📊 Budgets
+                </a>
+
+                <a href="savingsGoal.html" class="nav-link">
+                    🎯 Savings Goals
+                </a>
+
+                <a href="analytics.html" class="nav-link">
+                    📈 Analytics
+                </a>
+
+                <a href="financial-health.html" class="nav-link">
+                    ❤️ Financial Health
+                </a>
+
+            </nav>
+
+        </aside>
+
+
+        <!-- Main Content -->
+
+        <main class="main-content">
+
+
+            <!-- Header -->
+
+            <header class="top-header">
+
+                <div class="welcome">
+
+                    <h1>
+                        Financial Health
+                    </h1>
+
+                    <p>
+                        Check your overall financial condition
+                    </p>
+
+                </div>
+
+
+                <div class="profile">
+                    👤 Karuppasamy
+                </div>
+
+            </header>
+
+
+
+            <!-- Health Score -->
+
+            <section class="health-score-section">
+
+                <div class="health-score-card">
+
+                    <p>
+                        Your Financial Health Score
+                    </p>
+
+
+                    <h2 id="health-score">
+                        0
+                    </h2>
+
+
+                    <span id="health-status">
+                        -
+                    </span>
+
+
+                    <div class="health-score-progress">
+
+                        <div
+                            class="health-score-fill"
+                            id="health-score-fill"
+                        >
+                        </div>
+
+                    </div>
+
+
+                    <p
+                        class="health-message"
+                        id="health-message"
+                    >
+                        Add your financial data to calculate your health score.
+                    </p>
+
+                </div>
+
+            </section>
+
+
+
+            <!-- Health Factors -->
+
+            <section class="health-factors">
+
+                <h2>
+                    Health Factors
+                </h2>
+
+
+                <div class="health-factor-grid">
+
+
+                    <!-- Savings Rate -->
+
+                    <div class="health-factor-card">
+
+                        <div class="health-factor-header">
+
+                            <h3>
+                                💰 Savings Rate
+                            </h3>
+
+                            <strong id="savings-rate">
+                                0%
+                            </strong>
+
+                        </div>
+
+                        <p>
+                            Measures how much of your income remains after expenses.
+                        </p>
+
+                    </div>
+
+
+
+                    <!-- Budget Control -->
+
+                    <div class="health-factor-card">
+
+                        <div class="health-factor-header">
+
+                            <h3>
+                                📊 Budget Control
+                            </h3>
+
+                            <strong id="budget-control">
+                                0%
+                            </strong>
+
+                        </div>
+
+                        <p>
+                            Shows how well you are staying within your budgets.
+                        </p>
+
+                    </div>
+
+
+
+                    <!-- Expense Control -->
+
+                    <div class="health-factor-card">
+
+                        <div class="health-factor-header">
+
+                            <h3>
+                                💸 Expense Control
+                            </h3>
+
+                            <strong id="expense-control">
+                                0%
+                            </strong>
+
+                        </div>
+
+                        <p>
+                            Measures how well your expenses are controlled compared with your income.
+                        </p>
+
+                    </div>
+
+
+
+                    <!-- Savings Goals -->
+
+                    <div class="health-factor-card">
+
+                        <div class="health-factor-header">
+
+                            <h3>
+                                🎯 Savings Goals
+                            </h3>
+
+                            <strong id="savings-goals">
+                                0%
+                            </strong>
+
+                        </div>
+
+                        <p>
+                            Shows your average progress toward your savings goals.
+                        </p>
+
+                    </div>
+
+                </div>
+
+            </section>
+
+
+
+            <!-- Recommendations -->
+
+            <section class="recommendations">
+
+                <h2>
+                    Financial Recommendations
+                </h2>
+
+
+                <div
+                    class="recommendation-list"
+                    id="recommendation-list"
+                >
+
+                </div>
+
+            </section>
+
+        </main>
+
+    </div>
+
+
+    <!-- Financial Health JavaScript -->
+
+    <script src="js/financial-health.js"></script>
+
+</body>
+
+</html>

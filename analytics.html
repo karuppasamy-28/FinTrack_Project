@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>FinTrack - Analytics</title>
+
+    <link rel="stylesheet" href="./css/style.css">
+
+</head>
+
+<body>
+
+    <div class="app">
+
+        <!-- Sidebar -->
+
+        <aside class="sidebar">
+
+            <div class="logo">
+                💰 FinTrack
+            </div>
+
+
+            <nav class="sidebar-nav">
+
+                <a href="DashBoard.html" class="nav-link">
+                    🏠 Dashboard
+                </a>
+
+                <a href="Transactions.html" class="nav-link">
+                    💳 Transactions
+                </a>
+
+                <a href="Budgets.html" class="nav-link">
+                    📊 Budgets
+                </a>
+
+                <a href="savingsGoal.html" class="nav-link">
+                    🎯 Savings Goals
+                </a>
+
+                <a href="analytics.html" class="nav-link">
+                    📈 Analytics
+                </a>
+
+                <a href="financial-health.html" class="nav-link">
+                    ❤️ Financial Health
+                </a>
+
+            </nav>
+
+        </aside>
+
+
+        <!-- Main Content -->
+
+        <main class="main-content">
+
+
+            <!-- Header -->
+
+            <header class="top-header">
+
+                <div class="welcome">
+
+                    <h1>
+                        Spending Analytics
+                    </h1>
+
+                    <p>
+                        Understand where your money is going
+                    </p>
+
+                </div>
+
+
+                <div class="profile">
+                    👤 Karuppasamy
+                </div>
+
+            </header>
+
+
+
+            <!-- Analytics Summary -->
+
+            <section class="analytics-summary">
+
+
+                <!-- Total Spending -->
+
+                <div class="analytics-card">
+
+                    <p>
+                        Total Spending
+                    </p>
+
+                    <h2 id="total-spending">
+                        ₹0
+                    </h2>
+
+                </div>
+
+
+
+                <!-- Highest Spending -->
+
+                <div class="analytics-card">
+
+                    <p>
+                        Highest Spending
+                    </p>
+
+                    <h2 id="highest-spending">
+                        -
+                    </h2>
+
+                </div>
+
+
+
+                <!-- Average Monthly Spending -->
+
+                <div class="analytics-card">
+
+                    <p>
+                        Average Monthly Spending
+                    </p>
+
+                    <h2 id="average-monthly-spending">
+                        ₹0
+                    </h2>
+
+                </div>
+
+
+            </section>
+
+
+
+            <!-- Category Analysis -->
+
+            <section class="category-analysis">
+
+
+                <div class="section-title">
+
+                    <h2>
+                        Spending by Category
+                    </h2>
+
+                    <span id="analytics-month">
+                        -
+                    </span>
+
+                </div>
+
+
+
+                <!-- JavaScript will create
+                     category analysis here -->
+
+                <div id="analytics-categories">
+
+                </div>
+
+
+            </section>
+
+
+        </main>
+
+    </div>
+
+
+
+    <!-- Analytics JavaScript -->
+
+    <script src="js/analytics.js"></script>
+
+</body>
+
+</html>

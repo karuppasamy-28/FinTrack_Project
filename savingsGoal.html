@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>FinTrack - Savings Goals</title>
+
+    <link rel="stylesheet" href="./css/style.css">
+
+</head>
+
+<body>
+
+    <div class="app">
+
+        <aside class="sidebar">
+
+            <div class="logo">
+                💰 FinTrack
+            </div>
+
+            <nav class="sidebar-nav">
+
+                <a href="DashBoard.html" class="nav-link">
+                    🏠 Dashboard
+                </a>
+
+                <a href="Transactions.html" class="nav-link">
+                    💳 Transactions
+                </a>
+
+                <a href="Budgets.html" class="nav-link">
+                    📊 Budgets
+                </a>
+
+                <a href="savingsGoal.html" class="nav-link">
+                    🎯 Savings Goals
+                </a>
+
+                <a href="analytics.html" class="nav-link">
+                    📈 Analytics
+                </a>
+
+                <a href="financial-health.html" class="nav-link">
+                    ❤️ Financial Health
+                </a>
+
+            </nav>
+
+        </aside>
+
+
+        <main class="main-content">
+
+            <header class="top-header">
+
+                <div class="welcome">
+
+                    <h1>Savings Goals</h1>
+
+                    <p>
+                        Plan and track your savings goals
+                    </p>
+
+                </div>
+
+                <div class="profile">
+                    👤 Karuppasamy
+                </div>
+
+            </header>
+
+
+            <!-- Add Goal -->
+
+            <section class="goal-form">
+
+                <h2>Create Savings Goal</h2>
+
+                <div class="goal-form-grid">
+
+                    <div class="goal-form-group">
+
+                        <label for="goal-name">
+                            Goal Name
+                        </label>
+
+                        <input
+                            type="text"
+                            id="goal-name"
+                            placeholder="Example: New Laptop"
+                        >
+
+                    </div>
+
+
+                    <div class="goal-form-group">
+
+                        <label for="target-amount">
+                            Target Amount
+                        </label>
+
+                        <input
+                            type="number"
+                            id="target-amount"
+                            placeholder="Enter target amount"
+                        >
+
+                    </div>
+
+
+                    <div class="goal-form-group">
+
+                        <label for="saved-amount">
+                            Current Savings
+                        </label>
+
+                        <input
+                            type="number"
+                            id="saved-amount"
+                            placeholder="Enter current savings"
+                        >
+
+                    </div>
+
+
+                    <div class="goal-form-group">
+
+                        <label for="goal-deadline">
+                            Target Date
+                        </label>
+
+                        <input
+                            type="date"
+                            id="goal-deadline"
+                        >
+
+                    </div>
+
+                </div>
+
+
+                <button
+                    type="button"
+                    id="add-goal-btn"
+                >
+                    Add Goal
+                </button>
+
+            </section>
+
+
+            <!-- Goals -->
+
+            <section class="goals-section">
+
+                <h2>My Savings Goals</h2>
+
+
+                <div class="goal-cards">
+
+
+                    
+
+                </div>
+
+
+            </section>
+
+        </main>
+
+    </div>
+
+    <script src="js/savingsGoal.js"></script>
+
+</body>
+
+</html>
